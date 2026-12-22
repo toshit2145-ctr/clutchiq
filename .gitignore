@@ -1,0 +1,23 @@
+# GRID hackathon data: licensed, must never be committed
+data/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+
+# Secrets
+.env
+*.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# IDE caches (keep .idea if you want to show JetBrains usage)
+.vscode/
